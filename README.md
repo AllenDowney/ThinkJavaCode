@@ -1,4 +1,6 @@
 # ThinkJavaCode
+
+NOTE: This repo has the code for the first edition of *Think Java*, and it is no longer updated. The code for the second edition is at https://github.com/ChrisMayfield/ThinkJavaCode2.
 Supporting code for *Think Java* by Allen Downey and Chris Mayfield.
 
 This is a Git repository that contains the code examples from the book and starter code for some exercises.
